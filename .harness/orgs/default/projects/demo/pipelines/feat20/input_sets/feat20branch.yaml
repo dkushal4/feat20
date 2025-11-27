@@ -1,0 +1,19 @@
+inputSet:
+  name: feat20branch
+  identifier: feat20branch
+  orgIdentifier: default
+  projectIdentifier: demo
+  pipeline:
+    identifier: feat20
+    stages:
+      - stage:
+          identifier: dds
+          type: Custom
+          spec:
+            execution:
+              steps:
+                - step:
+                    identifier: Wait_1
+                    type: Wait
+                    spec:
+                      duration: 10s
